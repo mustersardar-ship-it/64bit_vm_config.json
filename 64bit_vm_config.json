@@ -1,0 +1,17 @@
+{
+  "vm_name": "Ultra_64Bit_Gaming_Phone",
+  "architecture": "aarch64",
+  "emulation_mode": "high_performance",
+  "bit_system": 64,
+  "ram_allocation": "1536MB",
+  "cpu_cores": 4,
+  "root_access": true,
+  "android_version": "7.1.2",
+  "gpu_acceleration": "enabled",
+  "rendering_engine": "opengl_3.0",
+  "features": {
+    "magisk_support": true,
+    "panel_integration": true,
+    "bypass_security": true
+  }
+}
